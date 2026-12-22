@@ -451,7 +451,7 @@ export function initEasterEgg({
     g.fillStyle = '#d9a862'; g.fillText(`TAX BILL PAID: ${(bitsCollected * 1.44).toFixed(2)}×10⁻²⁵ J`, 80, 354);
     g.fillStyle = '#68d4c5'; g.fillText(`PEAK FABRIC AIR: ${(maxAir * 1.8).toFixed(1)} m`, 80, 408);
     g.fillStyle = 'rgba(240,234,220,0.52)'; g.font = '400 20px "JetBrains Mono", monospace';
-    g.fillText('Find the secret: click the gold dot 5× at rayrrr21.github.io/Structure-of-Reality', 80, 508);
+    g.fillText('Find the secret: click the gold dot 3× at rayrrr21.github.io/Structure-of-Reality', 80, 508);
     const a = document.createElement('a'); a.download = 'quantum-rover-score.png'; a.href = c.toDataURL('image/png'); a.click();
     onFoley('lock'); showToast('SCORE CARD SAVED!');
   }
@@ -719,7 +719,7 @@ export function initEasterEgg({
     e.preventDefault(); e.stopPropagation();
     dotClicks++; clearTimeout(dotTimer);
     onFoley('tick', 0.9 + dotClicks * 0.14);
-    if (dotClicks >= 5) { dotClicks = 0; openEgg('gold-dot'); }
+    if (dotClicks >= 3) { dotClicks = 0; openEgg('gold-dot'); }
     else dotTimer = setTimeout(() => { dotClicks = 0; }, 1600);
   };
 
